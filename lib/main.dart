@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'profil.dart';
 
+const Color _profilePink = Color.fromARGB(255, 238, 110, 110);
+
 void main() {
   runApp(const MainApp());
 }
@@ -15,8 +17,15 @@ class MainApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF1A73E8)),
-        scaffoldBackgroundColor: const Color(0xFFF5F8FF),
+        colorScheme: ColorScheme.fromSeed(seedColor: _profilePink).copyWith(
+          primary: _profilePink,
+          onPrimary: Colors.white,
+          secondary: _profilePink,
+          onSecondary: Colors.white,
+          surface: Colors.white,
+          onSurface: _profilePink,
+        ),
+        scaffoldBackgroundColor: Colors.white,
       ),
       home: const MyHomePage(title: 'Profil Saya'),
     );
@@ -36,7 +45,7 @@ class MyHomePage extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color(0xFF1A73E8),
+        backgroundColor: _profilePink,
         centerTitle: true,
         elevation: 0,
         title: Text(
@@ -53,9 +62,12 @@ class MyHomePage extends StatelessWidget {
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 420),
             child: Card(
-              elevation: 4,
+              color: Colors.white,
+              elevation: 0,
+              shadowColor: Colors.white,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(20),
+                side: const BorderSide(color: _profilePink),
               ),
               child: Padding(
                 padding: const EdgeInsets.symmetric(
@@ -67,7 +79,7 @@ class MyHomePage extends StatelessWidget {
                   children: [
                     CircleAvatar(
                       radius: 44,
-                      backgroundColor: const Color(0xFF1A73E8),
+                      backgroundColor: _profilePink,
                       child: Text(
                         inisial,
                         style: const TextStyle(
@@ -84,17 +96,14 @@ class MyHomePage extends StatelessWidget {
                       style: const TextStyle(
                         fontSize: 24,
                         fontWeight: FontWeight.bold,
-                        color: Colors.black87,
+                        color: _profilePink,
                       ),
                     ),
                     const SizedBox(height: 6),
                     Text(
                       '${profilUtama.programStudi} / Semester ${profilUtama.semester}',
                       textAlign: TextAlign.center,
-                      style: const TextStyle(
-                        fontSize: 16,
-                        color: Colors.black54,
-                      ),
+                      style: const TextStyle(fontSize: 16, color: _profilePink),
                     ),
                     const SizedBox(height: 16),
                     Text(
@@ -103,7 +112,7 @@ class MyHomePage extends StatelessWidget {
                       style: const TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.w600,
-                        color: Color(0xFF1A73E8),
+                        color: _profilePink,
                       ),
                     ),
                     const SizedBox(height: 20),
@@ -114,6 +123,7 @@ class MyHomePage extends StatelessWidget {
                         style: TextStyle(
                           fontSize: 16,
                           fontWeight: FontWeight.bold,
+                          color: _profilePink,
                         ),
                       ),
                     ),
@@ -128,10 +138,13 @@ class MyHomePage extends StatelessWidget {
                             avatar: const Icon(
                               Icons.favorite_outline,
                               size: 18,
-                              color: Color(0xFF1A73E8),
+                              color: Colors.white,
                             ),
-                            label: Text(item),
-                            backgroundColor: const Color(0xFFEAF2FF),
+                            label: Text(
+                              item,
+                              style: const TextStyle(color: Colors.white),
+                            ),
+                            backgroundColor: _profilePink,
                             side: BorderSide.none,
                           ),
                       ],

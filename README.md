@@ -70,11 +70,35 @@ latihan_dart/
 └── profil.dart   # Latihan class, objek, dan List di Dart
 
 screenshots/
-└── profil-app.png
+└── profil-app.png # Tambahkan bukti screenshot aplikasi di sini
 ```
 
-## Coba Ubah Data Sendiri
-Buka `lib/profil.dart`, ubah nilai `nama`, `programStudi`, `semester`, dan `minat` pada `profilUtama` sesuai data kamu sendiri, lalu tekan **Save** atau **`r`** di terminal untuk melihat hasilnya langsung di layar!
+## Data Profil Saya
+
+- **Nama:** Vania
+- **Program studi:** IT
+- **Semester:** 3
+- **Minat:** Mobile dan IoT
+- **Sapaan:** Halo, Vania!
+
+Tampilan menggunakan warna `Color.fromARGB(255, 238, 110, 110)` dan putih. Data profil aplikasi dapat diubah di `lib/profil.dart`.
+
+## Latihan Dart
+
+Jalankan latihan class, objek, fungsi sapaan, dan daftar minat dengan:
+
+```bash
+dart run latihan_dart/profil.dart
+```
+
+Output yang dihasilkan:
+
+```text
+Halo, Vania!
+Mobile, IoT
+Halo, Vania!
+Web, Design
+```
 
 ## Pengumpulan Tugas ke GitHub
 
@@ -97,14 +121,6 @@ Nama repositori pengumpulan tugas: **`SJ1-MobileDev-GDGoCPENS`**
    git push origin main
    ```
 
-## Latihan Dart
-
-Jalankan latihan class dan objek dengan:
-
-```bash
-dart run latihan_dart/profil.dart
-```
-
 ---
 
 ### Cek Perubahan / Update Berikutnya (Commit & Push)
@@ -115,8 +131,12 @@ git commit -m "pesan singkat perubahan kamu"
 git push
 ```
 
-### Checklist Sebelum Mengumpulkan Link Repo
-- [ ] Nama repositori sudah **`SJ1-MobileDev-GDGoCPENS`** dan bersifat **Public**
-- [ ] Data di `lib/profil.dart` sudah diubah ke profil kamu sendiri
-- [ ] File `README.md` sudah ada dan rapi
+### Checklist Tugas
+- [x] Data profil diubah menjadi Vania, IT / Semester 3, minat Mobile dan IoT.
+- [x] Tampilan profil memuat inisial/avatar, nama, program studi, semester, sapaan, dan minat.
+- [x] Warna tampilan diubah ke merah muda karena keinginan.
+- [x] Latihan Dart membuat dua objek profil dengan daftar minat dan mencetak sapaan serta minat.
+- [x] Latihan Dart berhasil dijalankan dan output-nya dicatat di README.
+- [ ] Jalankan aplikasi di emulator/perangkat dan simpan screenshot ke `screenshots/profil-app.png`. Build Android belum berhasil di lingkungan ini karena versi Gradle proyek tidak cocok dengan versi Flutter yang terpasang.
+- [ ] Fork repositori, push perubahan ke GitHub, dan kirim tautannya melalui formulir pengumpulan.
 

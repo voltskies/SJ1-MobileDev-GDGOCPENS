@@ -10,8 +10,8 @@ class Profil {
 }
 
 void main() {
-  const profilPertama = Profil('Wisam', ['Mobile', 'Backend']);
-  const profilKedua = Profil('Nara Putri', ['UI', 'Mobile']);
+  const profilPertama = Profil('Vania', ['Mobile', 'IoT']);
+  const profilKedua = Profil('Vania Rahma', ['Web', 'Design']);
 
   for (final profil in [profilPertama, profilKedua]) {
     print(profil.sapa());
