@@ -65,6 +65,12 @@ lib/
 ├── main.dart     # Tampilan utama aplikasi profil
 ├── halo.dart     # Fungsi sapaan buatSapaan()
 └── profil.dart   # Class Profil dan data profilUtama
+
+latihan_dart/
+└── profil.dart   # Latihan class, objek, dan List di Dart
+
+screenshots/
+└── profil-app.png
 ```
 
 ## Coba Ubah Data Sendiri
@@ -90,6 +96,14 @@ Nama repositori pengumpulan tugas: **`SJ1-MobileDev-GDGoCPENS`**
    git commit -m "Study Jam 1: Ubah data profil pribadi"
    git push origin main
    ```
+
+## Latihan Dart
+
+Jalankan latihan class dan objek dengan:
+
+```bash
+dart run latihan_dart/profil.dart
+```
 
 ---
 
